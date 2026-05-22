@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #d70018;
+  --color-primary-container: #fee2e2;
+  --color-on-primary-container: #b91c1c;
+  --color-on-primary: #ffffff;
+
+  --color-surface: #f4f4f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #f9f9f9;
+  --color-surface-container-high: #e5e5e5;
+  --color-surface-container-highest: #ffffff;
+  --color-surface-bright: #ffffff;
+  --color-surface-variant: #e5e5e5;
+
+  --color-on-surface: #333333;
+  --color-on-surface-variant: #707070;
+
+  --color-outline: #e5e5e5;
+  --color-outline-variant: #e5e5e5;
+
+  --color-secondary-container: #d70018;
+  --color-on-secondary-container: #ffffff;
+  --color-secondary: #d70018;
+  --color-on-secondary: #ffffff;
+
+  --color-tertiary: #d70018;
+  --color-tertiary-container: #fee2e2;
+  --color-on-tertiary-container: #b91c1c;
+  --color-tertiary-fixed-dim: #fee2e2;
+
+  --color-error: #d70018;
+  --color-error-container: #fee2e2;
+  --color-on-error-container: #b91c1c;
+  --color-on-error: #ffffff;
+
+  --font-headline: "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+  --font-label: "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+@layer utilities {
+  .glass-header {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    backdrop-filter: none;
+  }
+  .hero-gradient {
+    background: #111111;
+    color: #ffffff;
+  }
+  .ambient-shadow {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .ghost-border {
+    border: 1px solid var(--color-outline);
+  }
+}
